@@ -1,0 +1,12 @@
+# Python 3.11
+torch==2.5.1
+torchvision==0.20.1
+numpy==1.26.4
+pandas>=1.5
+matplotlib>=3.6
+scikit-learn==1.6.1
+scipy==1.15.1
+pillow>=9.0
+gymnasium>=0.29
+tensorboard>=2.14
+transformers==4.46.3

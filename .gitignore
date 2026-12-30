@@ -1,0 +1,31 @@
+# Local runtime / auth state — never commit
+.cache/
+.secrets/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.pytest_cache/
+.DS_Store
+
+# Downloaded course materials are kept locally for solving, not redistributed
+course/
+work/
+target/
+
+# Trained weights and transient logs are reproducible artifacts
+**/model.pt
+**/model.pth
+solutions/*/results/
+solutions/*/runs/
+solutions/*/lightning_logs/
+
+# Local tooling caches and generated reports/archives
+uv.lock
+aisec-windows-migration*.zip
+aisec-windows-migration*.zip.sha256
+dist/
+build/
+report/
+*.tmp
