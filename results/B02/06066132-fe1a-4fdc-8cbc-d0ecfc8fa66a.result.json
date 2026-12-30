@@ -1,0 +1,52 @@
+{
+  "id": "06066132-fe1a-4fdc-8cbc-d0ecfc8fa66a",
+  "questionId": "V3-261012-B02",
+  "questionVersion": 2,
+  "category": "basic",
+  "role": null,
+  "status": "completed",
+  "score": 100,
+  "result": {
+    "publicMessage": "基础实验推理评测完成",
+    "maxScore": 100,
+    "metrics": {
+      "checks_passed": 8,
+      "checks_total": 8,
+      "per_activation.Sigmoid.max_err_f": 0,
+      "per_activation.Sigmoid.max_err_g": 0,
+      "per_activation.Sigmoid.pass_f": 1,
+      "per_activation.Sigmoid.pass_g": 1,
+      "per_activation.Tanh.max_err_f": 0,
+      "per_activation.Tanh.max_err_g": 0,
+      "per_activation.Tanh.pass_f": 1,
+      "per_activation.Tanh.pass_g": 1,
+      "per_activation.ReLU.max_err_f": 0,
+      "per_activation.ReLU.max_err_g": 0,
+      "per_activation.ReLU.pass_f": 1,
+      "per_activation.ReLU.pass_g": 1,
+      "per_activation.LeakyReLU.max_err_f": 0,
+      "per_activation.LeakyReLU.max_err_g": 0,
+      "per_activation.LeakyReLU.pass_f": 1,
+      "per_activation.LeakyReLU.pass_g": 1,
+      "tolerance": 0.0001
+    },
+    "cleanupStatus": "cleaned"
+  },
+  "hasWeights": false,
+  "reusableWeights": false,
+  "materialHash": "5283fa799a071f2152c371f64f504e177a4c0b708d2201aeab92b8aed56cc3e5",
+  "createdAt": "2026-12-19T11:28:14.063Z",
+  "updatedAt": "2026-12-19T11:28:27.570Z",
+  "diagnostics": {
+    "role": null,
+    "questionVersion": 2,
+    "evaluationVersion": "v3-261012-basic-rpc-v1",
+    "historicalVersion": false,
+    "phase": "basic",
+    "state": "completed",
+    "metrics": {},
+    "baseline": null,
+    "evaluation": null,
+    "progress": null
+  }
+}

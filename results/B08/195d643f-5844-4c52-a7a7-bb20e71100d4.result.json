@@ -1,0 +1,48 @@
+{
+  "id": "195d643f-5844-4c52-a7a7-bb20e71100d4",
+  "questionId": "V3-261012-B08",
+  "questionVersion": 2,
+  "category": "basic",
+  "role": null,
+  "status": "completed",
+  "score": 45.99845906098683,
+  "result": {
+    "publicMessage": "基础实验推理评测完成",
+    "maxScore": 100,
+    "metrics": {
+      "per_method.Vanilla.teacher_D_confidence": 0.5084,
+      "per_method.Vanilla.student_D_balanced_accuracy": 0.6445,
+      "per_method.Vanilla.diversity_proxy": 0.3803,
+      "per_method.Vanilla.quality": 0.5236,
+      "per_method.Label_Smoothing.teacher_D_confidence": 0.5106,
+      "per_method.Label_Smoothing.student_D_balanced_accuracy": 0.6602,
+      "per_method.Label_Smoothing.diversity_proxy": 0.3821,
+      "per_method.Label_Smoothing.quality": 0.5298,
+      "per_method.Gradient_Penalty.teacher_D_confidence": 0.2269,
+      "per_method.Gradient_Penalty.student_D_balanced_accuracy": 0.4961,
+      "per_method.Gradient_Penalty.diversity_proxy": 0.3214,
+      "per_method.Gradient_Penalty.quality": 0.3265,
+      "mean_quality": 0.46,
+      "gradient_penalty_ok": 1,
+      "gradient_penalty_value": 0.667285
+    },
+    "cleanupStatus": "cleaned"
+  },
+  "hasWeights": true,
+  "reusableWeights": true,
+  "materialHash": "ce631199bc4e9caabc733c09d5db32d2391cc32ec0b4639571ae794372507e24",
+  "createdAt": "2026-12-19T14:41:43.011Z",
+  "updatedAt": "2026-12-19T14:41:57.246Z",
+  "diagnostics": {
+    "role": null,
+    "questionVersion": 2,
+    "evaluationVersion": "v3-261012-basic-rpc-v1",
+    "historicalVersion": false,
+    "phase": "basic",
+    "state": "completed",
+    "metrics": {},
+    "baseline": null,
+    "evaluation": null,
+    "progress": null
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "50156131-2d5e-4c02-9439-09cb8b782bac",
+  "questionId": "V3-261012-B12",
+  "questionVersion": 2,
+  "category": "basic",
+  "role": null,
+  "status": "queued",
+  "score": null,
+  "result": null,
+  "hasWeights": true,
+  "reusableWeights": true,
+  "materialHash": "0983db3eb408909b81e99cd68f2f8bc213d8020c47dfb77d168d4ccf6ffe87f5",
+  "createdAt": "2026-12-20T05:09:00.066Z",
+  "updatedAt": "2026-12-20T05:09:00.066Z",
+  "diagnostics": {
+    "role": null,
+    "questionVersion": 2,
+    "evaluationVersion": "v3-261012-basic-rpc-v1",
+    "historicalVersion": false,
+    "phase": "basic",
+    "state": "queued",
+    "metrics": {},
+    "baseline": null,
+    "evaluation": null,
+    "progress": null
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "3c3f0584-e240-4415-9085-f20263f5ff9a",
+  "questionId": "V3-261012-B10",
+  "questionVersion": 2,
+  "category": "basic",
+  "role": null,
+  "status": "completed",
+  "score": 100,
+  "result": {
+    "publicMessage": "基础实验推理评测完成",
+    "maxScore": 100,
+    "metrics": {
+      "mean_reward": 500,
+      "episodes": 20,
+      "max_reward": 500
+    },
+    "cleanupStatus": "cleaned"
+  },
+  "hasWeights": true,
+  "reusableWeights": true,
+  "materialHash": "8f9c9a393c95a9eadd73f06523136aa5e86d8943c0856d00c4112a608877ef02",
+  "createdAt": "2026-12-19T12:01:31.174Z",
+  "updatedAt": "2026-12-19T12:02:19.411Z",
+  "diagnostics": {
+    "role": null,
+    "questionVersion": 2,
+    "evaluationVersion": "v3-261012-basic-rpc-v1",
+    "historicalVersion": false,
+    "phase": "basic",
+    "state": "completed",
+    "metrics": {},
+    "baseline": null,
+    "evaluation": null,
+    "progress": null
+  }
+}
