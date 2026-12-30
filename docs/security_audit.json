@@ -1,0 +1,69 @@
+{
+  "files_scanned": 38,
+  "total_findings": 0,
+  "high_count": 0,
+  "medium_count": 0,
+  "findings": [],
+  "licenses": [
+    {
+      "package": "torch",
+      "version": "2.5.1+cu121",
+      "license": "BSD-3-Clause",
+      "mit_status": "Compatible"
+    },
+    {
+      "package": "torchvision",
+      "version": "0.20.1+cu121",
+      "license": "BSD",
+      "mit_status": "Compatible"
+    },
+    {
+      "package": "numpy",
+      "version": "1.26.4",
+      "license": "BSD License",
+      "mit_status": "Compatible"
+    },
+    {
+      "package": "pandas",
+      "version": "3.0.6",
+      "license": "BSD 3-Clause License",
+      "mit_status": "Compatible"
+    },
+    {
+      "package": "matplotlib",
+      "version": "3.11.2",
+      "license": "PSF-based (Matplotlib License Agreement)",
+      "mit_status": "Compatible"
+    },
+    {
+      "package": "scikit-learn",
+      "version": "1.6.1",
+      "license": "BSD 3-Clause License",
+      "mit_status": "Compatible"
+    },
+    {
+      "package": "scipy",
+      "version": "1.15.1",
+      "license": "BSD License",
+      "mit_status": "Compatible"
+    },
+    {
+      "package": "pillow",
+      "version": "13.0.0",
+      "license": "MIT-CMU",
+      "mit_status": "Compatible"
+    },
+    {
+      "package": "gymnasium",
+      "version": "1.4.0",
+      "license": "MIT License",
+      "mit_status": "Compatible"
+    },
+    {
+      "package": "transformers",
+      "version": "4.46.3",
+      "license": "Apache 2.0 License",
+      "mit_status": "Compatible"
+    }
+  ]
+}
